@@ -1,0 +1,3 @@
+An interface is a contract that every class must follow.
+The filter keeps short words like cat, dog, and sun,
+but long words such as polymorphism and encapsulation fail the test!
